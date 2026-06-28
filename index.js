@@ -1,12 +1,12 @@
-precio = 400000
+const precio = 400000
 
-precioSpan = document.querySelector(".precio-inicial");
+const precioSpan = document.querySelector(".precio-inicial");
 precioSpan.innerHTML = precio
 
-cantidadSpan = document.querySelector(".cantidad")
-totalSpan = document.querySelector(".valor-total")
+const cantidadSpan = document.querySelector(".cantidad")
+const totalSpan = document.querySelector(".valor-total")
 
-cantidad = 0
+let cantidad = 0
 
 function sumar(){
 
@@ -26,6 +26,6 @@ cantidad = cantidad - 1
 
 cantidadSpan.innerHTML = cantidad
 
-valortotalSpan.innerHTML = cantidad * precio
+totalSpan.innerHTML = cantidad * precio
 
 }
